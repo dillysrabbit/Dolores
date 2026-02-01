@@ -1,0 +1,13 @@
+{
+  "name": "dolores",
+  "version": "1.0.0",
+  "description": "Dolores - Chat with your OpenAI Assistant, inspired by Mrs. Landingham from The West Wing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "openai": "^4.73.0"
+  }
+}
